@@ -1,0 +1,1532 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+<title>Курс UAV Лобарьова</title>
+<meta name="description" content="Мобільний курс інженерії мультироторних та FPV-БПЛА: Модуль 1 (Лекції 1–2), інтерактивні схеми, практикум, калькулятори батареї та ВМГ.">
+<meta name="theme-color" content="#0b1120" id="theme-color-meta">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Курс UAV">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogItCa0YPRgNGBIFVBViDQm9C+0LHQsNGA0YzQvtCy0LAiLCAic2hvcnRfbmFtZSI6ICLQmtGD0YDRgSBVQVYiLCAiZGVzY3JpcHRpb24iOiAi0JzQvtCx0ZbQu9GM0L3QuNC5INGW0L3RgtC10YDQsNC60YLQuNCy0L3QuNC5INC/0ZbQtNGA0YPRh9C90LjQuiDRltC3INC80YPQu9GM0YLQuNGA0L7RgtC+0YDQvdC40YUg0YLQsCBGUFYt0JHQn9Cb0JAiLCAic3RhcnRfdXJsIjogIi4vIiwgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsICJvcmllbnRhdGlvbiI6ICJwb3J0cmFpdCIsICJiYWNrZ3JvdW5kX2NvbG9yIjogIiMwYjExMjAiLCAidGhlbWVfY29sb3IiOiAiIzBiMTEyMCIsICJpY29ucyI6IFt7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQUxRQUFBQzBDQVlBQUFBOXpRWXlBQUFSYzBsRVFWUjRuTzJkYTJ3VXh4M0EvM2UraHgzN2dnMXRuSUNyb2tCVWtjWUpJUkJJQ05RaDJFbUZpUHBRU1JRcEQ1RzJhcHRLbGRwU1VRRmY2cUpVaXRRUGZVWjlwYWxTcWFGTlB6UkZDWTVERENISkJ3aVFSMFVyUVdvZW9YRUNHQnlEc2UvczZ3ZDd6cnZyM2JtWm5abWR4LzEvRWtKN3R6Y3pOL3Z6Zi8rN096ZVRhbXlaWHdZRWNZUzA3Z1lnaUV4UWFNUXBVR2pFS1ZCb3hDbFFhTVFwVUdqRUtWQm94Q2t5dWhzUVJ1dmVnenQxdHdGaFkyRDFrblc2MitBbFpjS0RGUlRZSFhRTHJrMW9sTmg5ZE1pZHFOQW9jZTJTbE55SkNjMGo4MkJYaDFGNUdSSk5TMDhmODNGTlFtcmxRck9JakFLN0E0dmdLc1ZXS2pSTlpwVFlmV2h5cTVKYWlkQW9NdUlsU2JHbEN4MGxNNHFNUklrdFUycXBUd3BSWm9SR2xBY3k3MzVKaTlDeVpDNDBGN28vUHYveHRxajNUMjAvVnJXTXRpMExwTlVuRzlQcWErbnBxMXJHWUZlSHRQcW02bFFXcWFVOCtnNlRXV1pVWnBFNGFuOGV1V3NGRm9tajl1ZVJPd3JpUmxEczFyMEhkNHBLTFN5MEtwbDVKV1lwcDVibDVwV1lwUnhSdVFlN090YkpsbG9vaHpaZDVxVEtOUjFaTXFzb044d1hrWnhhNm1nN1VabW5oS1BtWHl4UmxpWXVlYThXb3ZXVWNOVCtaSW15TkhISmV5TFJPaXhTeHlXMjBMTEhaZEFrNUpYUHUzOVV1YWUySDNOYWFwcUV2UEo1OTQ4cXQ2V25UMHArVFlpYmVzUktPV1NuR2xIU3RXMVpJQ3dkclF4WFU1QW82UWE3T21Ua3ZaRmxpS1Fnc2xJUEtmZWhWY2tzazZqeWptdzZuTmd0dENTZ3lTeVRxUEl5TzU2UDNaOHlycis0aFE3KzFjaVdlZEVUaTd0VnBRSlIwZHFWU0IwbWMybkQrbTdaTWhPaW9yWE1TTTBicGJtRWxwazNoMG1VVkU3cm90UmhFcWtTbWFVZW1YZFdlTHdUU2psa1BqeEorZ0xONVF0Q2dPUmtWbEdmaUZkYWZ2VnRhalEwdFYzVlVIV2ZXUlFkN1dJV1dsYnVyRFBWWUtuWE5xbDFwaG9zOWNhVk9tNHVyWDFlRHQybi9rVlBMTzdXMmdESjZKS1pVTnF3WG10L2FoY2FRV1RDSkxTcWRFTWtPdmNmM1QvalgxeUM3YkFsN1FpZXprV2lzOHorRExZanliVER5Sm1UYU5BNm1ydzNmK0d5cEpwalBhNzFwMVVwQjJ2VUVJa3V0WVNML2NuMGl4V1dsS1BRWEtCZURBUWZNZk5lakwxellEZjNJOVgycFd1NDZoQnRZNUlFSHpIelhvd2wwWis4YlF6N3BVdHdGRjYxQVV0VlV3N1cvSm4zWjBWUis4djhpUkpMT2JUNlZQeFVTdGIzYXdsc205aWZyRzJrRVJ4YVdtMFVuaFVwUjl4VG5rMm55aVJ4dVQrdEVCcEJXRUdoRWFkd1htZ2JUcE5KNG5wL09DODBnUHNIa1pWYTZBY3JoSlp4WTc4V0RpWU5HZC9maGdjc1ZnZ3RpMXFWdXBhK2QySkNpNDZYa0JVZG9nNnV6SEVtU2NBNlhpTE9BNVF3ZVB0ZjVqZ1RIcXlLMEtxbGRnMVozOU9HVklOZ2xkQUFrNTJMT1hWMVpPWE1Oc2tNa0xEUU1vZHBrczRXNlhCeTBHMUxOd2hSYVllSXpETDZWVmU2QVdCaGhBNURwUE5sNVppbUlDcXo3V2dYV3RaZytyZ0hJL1BzYkNuMW04TE43MTJNOVRsWk1vdE1OQ09EeElWVytjTlUzb01TSnJNdDZRWWg3SFRPSzdVc21VMzR3YTZXQ0sxU0dwR0RVN3J2bk1TV0pNZWhheHRqZjFabG1xSGpCN3ZhVXc2Q3pOL3hzUnlrcUZURHRyc2ZVZTFsaWRJeVpUWmxiaEJ0UXF1ZUU0TjJzTUprOWtablc2VDJ0ak1zU3RPa1ZpMnpydWtVdEVib01LbVBiRHE4VFZWT25YbDJkbFdaQ2FaTEhkYStLS21EWXN2TW1VMlNHY0NBbEVQMTNNM2s0RVdsR0xTODJWU3BhZTJLeXFlSjFDb3ZBQUZ3b2hrQW9Fc3RLdmFwN2NkaXlVd3dUV3FXOXRDa0ZzMTFvNkl5Z1A1Wm13QU1tcGVqYmNzQzZ2SVIzdjJxd2ZKSHdITkhvLy9vZmw5a0U1UmlXL0RIb3pTOGt2RDhjUjI2dGpFeWgrWmR5VXIyV29ZcU1VWm9nRWxaQzgyRmJ0cXMrcUlSTys2dHVmNmorMk0vdEJDQnlCVG4xaHo1REszZG9oSGJGSkVKUnFRY1FWVE80QjgzaDlRaHM0ejYyNWV1VVRxRHYya1lGYUc5c0t4a3hWc09ZZjdDWlZ5bjc2Qk1aOWZlRWJzOXZNenAzZWRyQjAra25yOXdHUlNhQ3dEQXRwSVZDeVpLN01WWW9iM3d5czBTNFhtbEppUXBNNm5QS3pVcnRETVJyOXltUyt6RkNxRzl5RXhIV0tUMlJ1ZWtaZmJXUzZSbWlkSThhWlZOc3JJZ1RlaHFjOXZwS3FzYTdVdlhPRFdFdEgzcG1tNlNaaENTN0UrUittUk1XU1pOYUZuenA4bWNpNDIxdnJqcGgybE1SV1pmMytub3p5VHJDMkxrWFE0ZHFCN2NmdnJ4NDByTGQyRnd2Z3hRYUErcXBDQXlxNUlhWlo0R2hRNWdteHkydFZjMUtIUUlNaVVKUm1XWlVScGxuZ2tLSFlIcHNwamVQbDJnMEJSRXBZbUt4cUpSR21XT0JvVkduQUtGVmtTMUtLejZObDZ0Z2tJcmdGVldsRm8rS0RUaUZDaTBaSGlqTGtacHVhRFFpRk9nMEJLSkcyMHhTc3ZEdXZIUUpqUDNoNS9XM1lTYUJ5TTA0aFFvTk9JVUtEVGlGQ2cwNGhRb05PSVVLRFRpRkNnMDRoUW9OT0lVS0RUaUZDZzA0aFFvTk9JVUtEVGlGRFUvdHgxRGZjYk5lOGZiUDRiMVp5UTR0MTBDOWZFc0g1RVVQUDFqV24rcUJsTU9DcVpPNEdocXUwd0FoWTdBZEdsTWI1OHVVT2dRYkpIRmxuWW1DUW9kd0RaSmJHdXZhbEJvRDdiS1lXdTdWWUJDVDJHN0ZMYTNYeFlvTkxnamd5dmZRNFNhRjlxbEJZTUFVR3JycGpHUXVhNGU2MEx3WkdtM09iMzd0Q3p0NWwybmtHWGh6ZURhNURSa3JmdG9DbFlJemJ2eUtjdmk3SEVqV2RKU3gxbDBFNEF1TmUvS3ZONzlUWmZiV0tGRkYxVVBLNGZJelN1ek4wb0R4SmRNRk40RjdQdVA3b2YycFdzQVFHeDVhUytteTIxa0RpMUw1ckJ5NDBabVhwbGtFN2YrZHc3czNpWkw1aUNxeWhYQnFBZzlKVEwxSW8wbFA2YjlRWkJJeXl1STkvU3Q2Zzh1RFBKOTV3UC9tU1h6N095cSs3QkVXWnE0NUQxVG9yVXhRdE1rNFYyUG1tVnhkcFkxc3duQlhGUmtmV3lSMFdnOEs5N1NaT2FWejd0L2xOeW50aDh6UW1valVvNG82UWE3T29RWFZ4L3M2b2dVMTVzWFIySGFBajBzN1ltU3VYVGZPV0hwMnJZc2lDekRoQlJFdTlBMG1XVkFJbG9jcVUyVG1VQnJGMDFtQUhuM3FhT2tQckxwc05iNytscUZEcE81dEdGOXQyeVpDWWV1YlF3Vk8weHFVMlVtaExVdlRPYlNmZWNxTWhOa1NoMG10czVJclUzb01KbGxpUXhBUDJqVnBEWmRab0szblZFeVJ5SHppYUpKVW10UE9RaEp5VXlJU2tGc2taa1ExVjZhekFUVlV1dEFpOUFxYjN1SkhDU1dpMFFUWWJrOUY0WEtzUjg2b25UaVFxdE1OZUk4QVF5UzVEMW1HWVJKd3hLZHZhaThVRXhhYXUwcGh5NlpDYnFmQU1xR1YyYUNMS2tYUGJFNDBTa1RnbWdYV2dZaUI2Tjk2UnF0QjBBMkl0Y0FMZ3c5VFZUbzRPbGNKRHIzSDkxZitSY1hjdkNEN2JBbDdRaWV6c2twWDFScTBYNE5waDVKcGgzV1JXalJ6aWJZZGplREZ4bmZUMVpmSjRsVlFzdnFYTmRsSnNqNm5qWkpuV3BzbVYrbTdkQzY5K0JPNy9aZ1Y4ZTZzUDJxeldlVzJmRzg3NUZvYWNONnJ0eFYxaytsYURtemFCdVRKUGlJbVhZeGxrVGZoY0hUUm9Eb0tjNWFldnA4RGc2c1hoTHFJRUNDYzlzRjU0aUwybC9sM0doVEVjdFh0cmMrMWphS29PcjcwZnFUWjVSZW5EcUM5VVh0bDhTY2QxYWtISmd6aXlNcnB6WWRLNFFXcGRabEp0UkNQemd2ZEMwY1JCNWM3dy9uaFVacUN4UWFjUW9yaEk1N21uVDk5Qm9YbC92VENxRVJoSlhFaEJZZEw4RWJIWGozbHpuT0pBbEV4MHVvN3Mrb2NTYXFzU3BDczNhcURhZEdFM0N4UDQyWmw0TVYwcmxoTi9sdDZuaFRjSzAvRXhWNnNLdkRkMnB2NmVtTGZXcVgyZG0ycFJ1RXRpMExmS2Qya2NsZVpQYW5yblFEd0xLVUEwR3FvVjFvM1lQcGd5UHNiRWYzN0VVMU45Rk0yT2xjbDlTcTV3WkpBaE4rbUVxck4rbnBEYlJFYUZPbE1iVmQxVEJsVG93Z090cWxQZVVnSkIybGRhYzZxa2s2U3V0T2RRamFoTmFaZXJpUWFnVFJtWHFZa0dvUXRFYm9NSWt5TzU3ZnBuSUdmeGRsSm9SSmRHVFRZYVV6K0pza000QUJLVWVVVExLbGppclA1TjhOeGlHcHVadWp5c09KWm9BdXRhall0REpjaWN4QmFGS0xpazBydzRTTFUyTWVmUWVmSW5waFdhWXRhbjlhZlM0VGZJcm9oWGNsSzV2V01qUkdhSUJKeVFyTmhXN2F3dzdSaUUwVHVlWEYzUURwNlpQVzBLTVB3ZmpKRTc1OXNzdHZnNmJ1eHl2YjQ2ZE93dERHQjBQTFM4K2RCN1ArK09mZ3k5dnF2dllJakIvdjk3M1k5T09mUVBiV0ZaWHRrU2QvQ1pmLy90Zkl0dWJ2L1NKYzhlM3ZWTGFMQjkrRTRjM2Y4KzNUdG1VQkZKb0wzYlNISGFJUjJ4U1JDVlZUanVBY0NNRTVFbFNnS25vbUhaWHpYZmVFdnA3cnZIdkdhMk12N2ZMdnM3YUxXbmJ1cnM3QTUxK00zRmVWZEVuSXpETW5CNEJoRWRvTHkwcFd2T1VrU2lvRnVidkNwY3pkMVFramYvZ3R3TVJFNWJXeDEvZkJGY1BEa0dwcUFnQ0F1b1hYUWQybjU4K0k1QUFBNmJsekliUG8rc3AyZVdRRWl2dGVwVGFIWlNVckZreUx5RUdNRmRvTHI5d201TWVaR3hkRHVyVjErb1ZpRVNDYkJRQ0E5SnhQUUhiSkxWQThzTi8zL3RpZTNaQmZkMi9scFlyNEFZSi9LTVc5ZlZBZXZjemNObDY1VFpmWWl4VkNlekZCVmhieVhmNjBZdVQzdjRHR2J6eFcyYzUxM3VNWEdpYlREcC9RZDY2RmthZCtCMUQyejlhV1g3UFd0ejFLU1RlcVlaT3NMREFKUGJCNnlUcnZISGN0UFgwN2czUGNWWnZiamdlWlpYSFd0eFVBVXVUMXhpc2JmMTF1THB6eDdwdHFhcmdPQU80bjIrbDArbXlodWZBclg0SDUrbXhtVmNkM0FTQUhBQUJuUHJxUWZXWFh6OHBmK05KanFhdXZtUTBBa0Z1NXFwU2VlL1ZQNGRMRjBjcm5UcCtBOHYvZS8xYnFtbmx6QUFEU3JhMXc1WW9WVDVlUHZGdTVNazFkOTVsNTZYbHRHOGwyK2FNUHp6ZWMvTy9Qb2JuQTh2MFNJVzU5d2FuQ2VQTm5nQVRudG1ORjVkeDIxZW9Mem0xM2NlamlOOGZQZit4N0xUczhBazJlN1ltSmlUbkI5dVk2YjRkTWZYMWwrL0x1M2xramcwUGJHbmIzUXYwRFUzZEVjcm5NMkUyMy9HRDBCZjgxZHYydUY2SGhrVWNyMjZYbEt4Kys5TVlibGUwcmJsMEpkWjc5UjNlOTBEd3lPQlRaWHpyN1V3ZEdQRmh4alh6Z0xzYlk3dDdKLzE5NTJmZDZyblBtWFpDeDNoNWZpcEZiM1ZISnZhR3VEbklkZC9yMkgrMzEzeDJwZFppRjFuSDd6a2JTbjd3S01qY3RybXlQbnpnTzQrOU5YbmlOSCsrSDh2SCtBZkplNW9aMlNNK2Q2L3Y4eEljRFVIcnJVR1U3MWRRRTJlVzNBUUJBZHVreVNNMXFycnhYZXZjZG1EaDlXc1hYMEU2Y2RBTUFJN1IwY3AxM0E2U211NVZFWjBMNXRUMy84bTduMTg2OEp6MGF1Q2VkbjdybkhMeTdRYnYzWEtzSUNlMWFsQzZQamZsZnFLdWJ1VlB3dGRGUjMyYndnVWpESTQ5V3hwTzA5UFJCK29HSDEvajI3N3diSUpYeWZhYjQ2aDRvajR4VXRyUExWMEQ2cWxiSTNyWnl1cTJqb3pDMnQ2L2FWN0lTRWErNGhHWU4rN1pTUG5mV3QrMDl2UlBTTGY1RkxpYzhuOGxjLzFtb2Evc1VWNTNwMXFzaDAzNmp2eDJYTDBOeDM1N3BGekpaYU55OEZWTDVmT1dsNHV2N29IelJ6b1ZDZWVIeGpqdEN1NXhMRnc4ZjhtMW5iMTR5WTU5TTRMV1M1elBCUjlwREd4K0V3YTRPMzcvU2h2WGRGeDY4MzdkZlB1VGljTFRIbjNaa2JtajNiYnVhYnNUTm5RbFNjbWhYcEI1OWJnZEFxVmpaem4vNUs1RHJ1Z2RTVjE0SjZkbHpvUDcrQnlDM2FuWGwvZktGOHpENndqOG5ON0paeUgxdU9wdVlPSHNHeGsrZERLMW5ZdUFEbUJqNG9MS2RYZDBCcVh5OWI1L1MyNGRoWW1BZytORksyY1dEYjNKL1A5T1I0VkVzb2NQK2FseVFldnprQ1JqZS9pTW9qMXdDQUlCVXZoNGF2NzhabXYvMkQ1ajFsK2VnWWVQWEt4ZDhFMmZQd1BEV3pWQWVIZ1lBZ056dGQxVEdZUUNBNzA1RkdON0lubXBvZ093ZHEvdzdsTXN3OW5KUDZHZkhYbjdKTnc3RUJjTDhpWlBpeG83UXJ1YlR4ZGRlaGFHTkQ4SEluNTZDMHJ0dlEvbkNlWUJTQ2FCWWhJbHpaNkY0OEFCY2V2SVhNUFRWaDZIMG4zOVhQaGRNTjBwdkhhYlhFeEErMy9YNUdmdU05b1NuRmNHUmVTNFMxeStwWXpuQ0hvbmJ5TVRaTTNENW1hZmg4ak5QTTM5bWVPdG1yanJHZW5zbUg2TFEybkg2Zld2R3JvZ2c4K3d1bEVPN21ub2d5U0VyMVNBSVh4U2kxRWhjWk1zTUlDbmxDSTdHQTVodXJBc3BDQ0tYcUlBbjQ3cXM2dExJUEFTbEpxRFVDRUdsekFDU3gzSkVOUXBURUFSQXZjd0FraU0wSVNwU0EyQzBya1ZvQVUzMjdWOGxRaE5RN05vbVNaRUpTb1VHb0V0TlFMbmRnU1c5VlBsUVRyblFCQmF4Q1NpNFBmQmNIeVh4ZERreG9RSDRwRWJjSXFtaEVva0s3UVhsZGg4ZDQzMjBDZTBGNVhZSDNZUFdqQkE2Q0FwdUQ3b0ZEbUtrMEFnU0YvelZOK0lVS0RUaUZDZzA0aFFvTk9JVUtEVGlGQ2cwNGhUL0IzSm1lS1VCb1BBWEFBQUFBRWxGVGtTdVFtQ0MiLCAic2l6ZXMiOiAiMTgweDE4MCIsICJ0eXBlIjogImltYWdlL3BuZyJ9XX0=">
+<style>
+:root {
+  --bg: #0b1120;
+  --surface: #131d33;
+  --surface-2: #1b2844;
+  --border: #263554;
+  --text: #eef2f9;
+  --muted: #93a4c3;
+  --accent: #22d3ee;
+  --accent-soft: rgba(34, 211, 238, 0.14);
+  --amber: #f59e0b;
+  --amber-soft: rgba(245, 158, 11, 0.14);
+  --green: #10b981;
+  --green-soft: rgba(16, 185, 129, 0.15);
+  --red: #ef4444;
+  --red-soft: rgba(239, 68, 68, 0.15);
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+  --radius: 16px;
+  --tab-h: 68px;
+}
+html[data-theme="light"] {
+  --bg: #f1f5f9;
+  --surface: #ffffff;
+  --surface-2: #e8eef7;
+  --border: #cbd5e1;
+  --text: #0f172a;
+  --muted: #475569;
+  --accent: #0284c7;
+  --accent-soft: rgba(2, 132, 199, 0.12);
+  --amber: #d97706;
+  --amber-soft: rgba(217, 119, 6, 0.12);
+  --green: #059669;
+  --green-soft: rgba(5, 150, 105, 0.12);
+  --red: #dc2626;
+  --red-soft: rgba(220, 38, 38, 0.12);
+  --shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body {
+  margin: 0; padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  overscroll-behavior-y: none;
+}
+body {
+  padding-top: calc(env(safe-area-inset-top) + 60px);
+  padding-bottom: calc(env(safe-area-inset-bottom) + var(--tab-h) + 18px);
+}
+.topbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 40;
+  padding-top: env(safe-area-inset-top);
+  height: calc(env(safe-area-inset-top) + 56px);
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 16px;
+  padding-right: 12px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.brand-dot {
+  width: 30px; height: 30px;
+  border-radius: 9px;
+  background: linear-gradient(135deg, var(--accent), #3b82f6);
+  display: grid; place-items: center;
+  color: #0b1120;
+  font-weight: 800;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+.brand-title {
+  font-size: 16px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.brand-sub {
+  font-size: 11px;
+  color: var(--muted);
+  display: block;
+  margin-top: -2px;
+}
+.icon-btn {
+  min-width: 44px; min-height: 44px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 18px;
+  display: grid; place-items: center;
+  cursor: pointer;
+}
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 12px 14px 16px;
+}
+.view { display: none; animation: fadeIn 0.2s ease; }
+.view.active { display: block; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow);
+}
+.hero-card {
+  background: linear-gradient(145deg, var(--surface) 0%, var(--surface-2) 100%);
+  border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
+}
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+h1, h2, h3 { margin: 0 0 8px; line-height: 1.25; }
+h1 { font-size: 22px; }
+h2 { font-size: 18px; }
+h3 { font-size: 16px; }
+p { margin: 0 0 10px; }
+.muted { color: var(--muted); font-size: 14px; }
+.small { font-size: 13px; }
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 12px;
+}
+.stat-box {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 8px;
+  text-align: center;
+}
+.stat-val { font-size: 19px; font-weight: 800; color: var(--accent); line-height: 1.2; }
+.stat-lbl { font-size: 11px; color: var(--muted); margin-top: 2px; }
+
+.progress-bar {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  margin: 10px 0 4px;
+}
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent), var(--green));
+  width: 0%;
+  transition: width 0.3s ease;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.badge-ready { background: var(--green-soft); color: var(--green); }
+.badge-plan { background: var(--amber-soft); color: var(--amber); }
+.badge-info { background: var(--accent-soft); color: var(--accent); }
+
+.stage-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+.stage-head {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  padding: 14px 16px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  text-align: left;
+  cursor: pointer;
+  min-height: 48px;
+  font-family: inherit;
+}
+.stage-num {
+  width: 28px; height: 28px;
+  border-radius: 9px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 800;
+  font-size: 13px;
+  display: grid; place-items: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.stage-body {
+  display: none;
+  padding: 0 16px 14px 54px;
+  font-size: 14px;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
+}
+.stage-item.open .stage-body { display: block; }
+
+.segmented {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 5px;
+  border-radius: 14px;
+  margin-bottom: 12px;
+}
+.seg-btn {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-weight: 700;
+  font-size: 14px;
+  min-height: 44px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-family: inherit;
+}
+.seg-btn.active {
+  background: var(--accent);
+  color: #0b1120;
+}
+
+.lesson-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.lesson-head {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  padding: 15px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+  min-height: 52px;
+}
+.lesson-body {
+  display: none;
+  padding: 0 16px 16px;
+  border-top: 1px solid var(--border);
+  padding-top: 14px;
+}
+.lesson-card.open .lesson-body { display: block; }
+.lesson-body ul { margin: 6px 0 12px; padding-left: 18px; }
+.lesson-body li { margin-bottom: 6px; font-size: 14.5px; }
+
+.callout {
+  background: var(--accent-soft);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 12px 12px 0;
+  padding: 10px 12px;
+  margin: 10px 0 12px;
+  font-size: 14px;
+}
+.callout-warn {
+  background: var(--amber-soft);
+  border-left-color: var(--amber);
+}
+
+.video-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--text);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 11px 12px;
+  margin-top: 8px;
+  min-height: 48px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.video-icon {
+  width: 30px; height: 22px;
+  border-radius: 6px;
+  background: #ef4444;
+  color: #fff;
+  display: grid; place-items: center;
+  font-size: 11px;
+  flex-shrink: 0;
+}
+
+.done-btn, .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  font-family: inherit;
+  margin-top: 12px;
+}
+.done-btn.is-done {
+  background: var(--green-soft);
+  border-color: var(--green);
+  color: var(--green);
+}
+.btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #0b1120;
+}
+.btn-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
+.btn-row-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 10px; }
+
+.svg-box {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 10px;
+  margin: 12px 0;
+}
+.svg-box svg { width: 100%; height: auto; display: block; }
+.ctrl-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0 6px;
+}
+.pill {
+  flex: 1 1 calc(33% - 6px);
+  min-width: 82px;
+  min-height: 40px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+}
+.pill.active { background: var(--accent); border-color: var(--accent); color: #0b1120; }
+.node-clickable { cursor: pointer; }
+.wire-info {
+  margin-top: 8px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 13.5px;
+}
+
+.tbl-wrap { overflow-x: auto; margin: 10px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td {
+  border-bottom: 1px solid var(--border);
+  padding: 8px 7px;
+  text-align: left;
+  vertical-align: top;
+}
+th { color: var(--accent); font-weight: 700; background: var(--bg); }
+
+.check-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+  min-height: 48px;
+}
+.check-item:last-child { border-bottom: 0; }
+.check-item input[type="checkbox"] {
+  width: 22px; height: 22px;
+  margin-top: 2px;
+  accent-color: var(--green);
+  flex-shrink: 0;
+}
+.check-item.checked .check-text { color: var(--muted); text-decoration: line-through; }
+
+.flashcard {
+  background: linear-gradient(145deg, var(--surface-2), var(--surface));
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--border));
+  border-radius: 16px;
+  padding: 20px 16px;
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+  margin: 10px 0;
+}
+.flash-q { font-size: 16px; font-weight: 700; }
+.flash-a { font-size: 14.5px; color: var(--muted); margin-top: 8px; }
+
+.quiz-opt {
+  width: 100%;
+  text-align: left;
+  min-height: 46px;
+  padding: 10px 12px;
+  margin-top: 8px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 14px;
+  cursor: pointer;
+  font-family: inherit;
+}
+.quiz-opt.correct { background: var(--green-soft); border-color: var(--green); color: var(--green); font-weight: 700; }
+.quiz-opt.wrong { background: var(--red-soft); border-color: var(--red); color: var(--red); }
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 10px;
+}
+label.field { display: flex; flex-direction: column; gap: 4px; font-size: 12.5px; color: var(--muted); font-weight: 600; }
+input[type="number"], select, textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 15px;
+  font-family: inherit;
+}
+.result-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 12px;
+}
+.res-box {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px;
+}
+.res-val { font-size: 18px; font-weight: 800; color: var(--accent); }
+.res-lbl { font-size: 11.5px; color: var(--muted); }
+
+.tabbar {
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  z-index: 40;
+  height: calc(env(safe-area-inset-bottom) + var(--tab-h));
+  padding-bottom: env(safe-area-inset-bottom);
+  background: color-mix(in srgb, var(--surface) 94%, transparent);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-top: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.tab-btn {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  min-height: 54px;
+}
+.tab-btn .ico { font-size: 20px; line-height: 1; }
+.tab-btn.active { color: var(--accent); }
+
+.toast {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: calc(env(safe-area-inset-bottom) + var(--tab-h) + 14px);
+  background: var(--text);
+  color: var(--bg);
+  padding: 9px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+  z-index: 60;
+}
+.toast.show { opacity: 1; }
+
+@keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@keyframes spinCCW { from { transform: rotate(0deg); } to { transform: rotate(-360deg); } }
+.rotor-cw { transform-box: fill-box; transform-origin: center; animation: spinCW var(--dur, 1.4s) linear infinite; }
+.rotor-ccw { transform-box: fill-box; transform-origin: center; animation: spinCCW var(--dur, 1.4s) linear infinite; }
+code {
+  background: var(--surface-2);
+  padding: 1px 5px;
+  border-radius: 5px;
+  font-size: 13.5px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-dot">UAV</div>
+    <div style="min-width:0">
+      <div class="brand-title">Курс UAV Лобарьова</div>
+      <span class="brand-sub">Мультироторні та FPV-БПЛА</span>
+    </div>
+  </div>
+  <button class="icon-btn" id="themeToggle" aria-label="Змінити тему">☀️</button>
+</header>
+
+<main>
+  <!-- VIEW 1: РОАДМАПА -->
+  <section id="view-roadmap" class="view active">
+    <div class="card hero-card">
+      <div class="eyebrow">Модуль 1 · старт 27 листопада 2026</div>
+      <h1>Університетський курс інженерії мультироторних та FPV-БПЛА</h1>
+      <p class="muted">Спеціалізація: виключно мультироторні безпілотні авіаційні системи (FPV, розвідувальні та далекобійні квадро-, гекса-, октокоптери, X8). Опорний підручник: Quan Quan <em>«Introduction to Multicopter Design and Control»</em>.</p>
+      <div class="progress-bar"><div class="progress-fill" id="overallProgressFill"></div></div>
+      <div class="small muted" id="overallProgressText">Вивчено 0 з 8 пунктів Лекцій 1–2</div>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-val" id="statLessons">0/8</div>
+          <div class="stat-lbl">Лекції 1–2</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" id="statSim">0.0</div>
+          <div class="stat-lbl">Год симулятора</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" id="statSafety">0/7</div>
+          <div class="stat-lbl">Правил безпеки</div>
+        </div>
+      </div>
+      <button class="btn btn-primary" onclick="switchTab('lectures')">Перейти до Лекцій 1–2 →</button>
+    </div>
+
+    <h2 style="margin:14px 4px 10px">Програма курсу (6 етапів)</h2>
+    <div id="roadmapList"></div>
+  </section>
+
+  <!-- VIEW 2: ЛЕКЦІЇ -->
+  <section id="view-lectures" class="view">
+    <div class="segmented">
+      <button class="seg-btn active" id="lecBtn1" onclick="showLecture(1)">Лекція 1 · Фізика</button>
+      <button class="seg-btn" id="lecBtn2" onclick="showLecture(2)">Лекція 2 · Залізо</button>
+    </div>
+
+    <!-- ЛЕКЦІЯ 1 -->
+    <div id="lecture-1">
+      <article class="lesson-card open" data-lesson="1.1">
+        <button class="lesson-head" onclick="toggleLesson(this)">
+          <div>
+            <div class="eyebrow" style="margin-bottom:2px">Пункт 1.1 · База</div>
+            <h3>Терміни (БПЛА/БАС) і класифікація мультироторів</h3>
+          </div>
+          <span class="badge badge-info" id="badge-1.1">Нове</span>
+        </button>
+        <div class="lesson-body">
+          <ul>
+            <li><strong>БПЛА (безпілотний літальний апарат)</strong> — сам літальний борт без екіпажу на борту.</li>
+            <li><strong>БАС (безпілотна авіаційна система)</strong> — весь комплекс разом: мультироторний БПЛА + наземна станція керування (пульт передавача, FPV-окуляри або монітор, наземні приймальні антени) + радіолінія зв'язку.</li>
+          </ul>
+          <div class="callout"><strong>Аналогія:</strong> БПЛА — це як автомобіль, а БАС — це автомобіль разом із водієм, кермом, дорогою та заправною станцією.</div>
+          <p class="small"><strong>Класифікація за кількістю роторів і розміром пропелерів</strong> (Quan Quan):</p>
+          <ul>
+            <li><strong>Мікродрони із захистом гвинтів:</strong> Tiny Whoop 65–75 мм, Cinewhoop 2.5"–3.5" — для приміщень і безпечних тренувань.</li>
+            <li><strong>Маневрові 5" FPV-дрони (Freestyle / Racing):</strong> стандарт індустрії (тягоозброєність 6:1–10:1, ручний режим Acro).</li>
+            <li><strong>Стабілізовані розвідувальні коптери (DJI Mavic / Autel):</strong> утримання точки за GNSS та нижніми оптичними сенсорами.</li>
+            <li><strong>Далекобійні (Long-Range 7"–10") та важкі носії (10"–15"+):</strong> схеми гекса-, октокоптерів та коаксіальні X8.</li>
+          </ul>
+          <a class="video-link" href="https://www.youtube.com/watch?v=sfohRjv3Fyk" target="_blank" rel="noopener">
+            <span class="video-icon">▶</span>
+            <span>Базові поняття про FPV дрони та обладнання — Є-Дрон</span>
+          </a>
+          <button class="done-btn" onclick="toggleDone('1.1')">Позначити вивченим</button>
+        </div>
+      </article>
+
+      <article class="lesson-card" data-lesson="1.2">
+        <button class="lesson-head" onclick="toggleLesson(this)">
+          <div>
+            <div class="eyebrow" style="margin-bottom:2px">Пункт 1.2 · Інтерактивна схема</div>
+            <h3>Механіка польоту: QUAD X, 4 канали та CW/CCW</h3>
+          </div>
+          <span class="badge badge-info" id="badge-1.2">Нове</span>
+        </button>
+        <div class="lesson-body">
+          <p class="small muted">Обери маневр нижче, щоб побачити, які мотори прискорюються (зелений), а які сповільнюються (бурштиновий). Ніс дрона спрямований угору:</p>
+          <div class="ctrl-pills">
+            <button class="pill active" data-maneuver="hover" onclick="setManeuver('hover')">Висіння</button>
+            <button class="pill" data-maneuver="throttle" onclick="setManeuver('throttle')">Газ ↑</button>
+            <button class="pill" data-maneuver="pitch" onclick="setManeuver('pitch')">Тангаж ↑</button>
+            <button class="pill" data-maneuver="roll" onclick="setManeuver('roll')">Крен →</button>
+            <button class="pill" data-maneuver="yaw" onclick="setManeuver('yaw')">Рискання ↻</button>
+          </div>
+          <div class="svg-box">
+            <svg viewBox="0 0 360 300" aria-label="Схема квадрокоптера QUAD X">
+              <!-- Arms -->
+              <line x1="90" y1="78" x2="270" y2="228" stroke="#64748b" stroke-width="10" stroke-linecap="round"/>
+              <line x1="270" y1="78" x2="90" y2="228" stroke="#64748b" stroke-width="10" stroke-linecap="round"/>
+              <!-- Center body -->
+              <rect x="148" y="108" width="64" height="90" rx="14" fill="#1e293b" stroke="#22d3ee" stroke-width="2.5"/>
+              <polygon points="180,118 168,140 192,140" fill="#f59e0b"/>
+              <text x="180" y="160" text-anchor="middle" fill="#eef2f9" font-size="11" font-weight="700">КАМЕРА ↑</text>
+              <text x="180" y="182" text-anchor="middle" fill="#93a4c3" font-size="10">ЦЕНТР (FC)</text>
+
+              <!-- M4 Front-Left CW -->
+              <g id="m4-group">
+                <circle id="m4-ring" cx="84" cy="74" r="40" fill="rgba(34,211,238,0.12)" stroke="#22d3ee" stroke-width="3"/>
+                <g class="rotor-cw" id="m4-blade">
+                  <ellipse cx="84" cy="74" rx="31" ry="5" fill="#cbd5e1" opacity="0.75"/>
+                  <ellipse cx="84" cy="74" rx="5" ry="31" fill="#cbd5e1" opacity="0.75"/>
+                </g>
+                <circle cx="84" cy="74" r="9" fill="#0f172a" stroke="#22d3ee" stroke-width="2"/>
+                <text x="84" y="24" text-anchor="middle" fill="#eef2f9" font-size="12" font-weight="700">M4 · CW ↻</text>
+                <text id="m4-spd" x="84" y="129" text-anchor="middle" fill="#22d3ee" font-size="11" font-weight="700">НОРМА</text>
+              </g>
+
+              <!-- M2 Front-Right CCW -->
+              <g id="m2-group">
+                <circle id="m2-ring" cx="276" cy="74" r="40" fill="rgba(34,211,238,0.12)" stroke="#22d3ee" stroke-width="3"/>
+                <g class="rotor-ccw" id="m2-blade">
+                  <ellipse cx="276" cy="74" rx="31" ry="5" fill="#cbd5e1" opacity="0.75"/>
+                  <ellipse cx="276" cy="74" rx="5" ry="31" fill="#cbd5e1" opacity="0.75"/>
+                </g>
+                <circle cx="276" cy="74" r="9" fill="#0f172a" stroke="#22d3ee" stroke-width="2"/>
+                <text x="276" y="24" text-anchor="middle" fill="#eef2f9" font-size="12" font-weight="700">M2 · CCW ↺</text>
+                <text id="m2-spd" x="276" y="129" text-anchor="middle" fill="#22d3ee" font-size="11" font-weight="700">НОРМА</text>
+              </g>
+
+              <!-- M3 Rear-Left CCW -->
+              <g id="m3-group">
+                <circle id="m3-ring" cx="84" cy="232" r="40" fill="rgba(34,211,238,0.12)" stroke="#22d3ee" stroke-width="3"/>
+                <g class="rotor-ccw" id="m3-blade">
+                  <ellipse cx="84" cy="232" rx="31" ry="5" fill="#cbd5e1" opacity="0.75"/>
+                  <ellipse cx="84" cy="232" rx="5" ry="31" fill="#cbd5e1" opacity="0.75"/>
+                </g>
+                <circle cx="84" cy="232" r="9" fill="#0f172a" stroke="#22d3ee" stroke-width="2"/>
+                <text x="84" y="289" text-anchor="middle" fill="#eef2f9" font-size="12" font-weight="700">M3 · CCW ↺</text>
+                <text id="m3-spd" x="84" y="185" text-anchor="middle" fill="#22d3ee" font-size="11" font-weight="700">НОРМА</text>
+              </g>
+
+              <!-- M1 Rear-Right CW -->
+              <g id="m1-group">
+                <circle id="m1-ring" cx="276" cy="232" r="40" fill="rgba(34,211,238,0.12)" stroke="#22d3ee" stroke-width="3"/>
+                <g class="rotor-cw" id="m1-blade">
+                  <ellipse cx="276" cy="232" rx="31" ry="5" fill="#cbd5e1" opacity="0.75"/>
+                  <ellipse cx="276" cy="232" rx="5" ry="31" fill="#cbd5e1" opacity="0.75"/>
+                </g>
+                <circle cx="276" cy="232" r="9" fill="#0f172a" stroke="#22d3ee" stroke-width="2"/>
+                <text x="276" y="289" text-anchor="middle" fill="#eef2f9" font-size="12" font-weight="700">M1 · CW ↻</text>
+                <text id="m1-spd" x="276" y="185" text-anchor="middle" fill="#22d3ee" font-size="11" font-weight="700">НОРМА</text>
+              </g>
+            </svg>
+            <div class="wire-info" id="maneuverDesc"><strong>Висіння:</strong> усі 4 мотори працюють однаково. Реактивні моменти діагональних пар (M1, M4 CW та M2, M3 CCW) взаємно компенсують один одного.</div>
+          </div>
+          <ul>
+            <li><strong>Реактивний момент:</strong> за III законом Ньютона обертання гвинта CW намагається розвернути раму CCW. Дві діагональні пари обертаються назустріч.</li>
+            <li><strong>Газ (Throttle):</strong> синхронна зміна обертів усіх 4 моторів.</li>
+            <li><strong>Тангаж (Pitch):</strong> уперед — задні (M1, M3) швидше, передні (M2, M4) повільніше.</li>
+            <li><strong>Крен (Roll):</strong> праворуч — ліві (M3, M4) швидше, праві (M1, M2) повільніше.</li>
+            <li><strong>Рискання (Yaw):</strong> ніс праворуч — пара CCW (M2, M3) швидше, пара CW (M1, M4) повільніше.</li>
+          </ul>
+          <a class="video-link" href="https://www.youtube.com/watch?v=uB4J984oxuw" target="_blank" rel="noopener">
+            <span class="video-icon">▶</span>
+            <span>Як керувати FPV дроном? Вчимось літати і повертати — Є-Дрон</span>
+          </a>
+          <button class="done-btn" onclick="toggleDone('1.2')">Позначити вивченим</button>
+        </div>
+      </article>
+
+      <article class="lesson-card" data-lesson="1.3">
+        <button class="lesson-head" onclick="toggleLesson(this)">
+          <div>
+            <div class="eyebrow" style="margin-bottom:2px">Пункт 1.3 · Аеродинаміка</div>
+            <h3>4 критичні явища та тренінг у симуляторах</h3>
+          </div>
+          <span class="badge badge-info" id="badge-1.3">Нове</span>
+        </button>
+        <div class="lesson-body">
+          <ul>
+            <li><strong>Ефект землі (Ground Effect):</strong> на висоті менше одного діаметра гвинта над землею повітряна подушка підкидає дрон при посадці.</li>
+            <li><strong>Вихрове кільце (Vortex Ring State — VRS):</strong> при стрімкому вертикальному спуску без горизонтальної швидкості коптер провалюється у власний турбулентний потік і втрачає тягу.</li>
+            <li><strong>Пропвош (Propwash):</strong> високочастотні вібрації при виході з пікірування у власний повітряний слід.</li>
+            <li><strong>Трансляційна підйомна сила (Translational Lift):</strong> при русі вперед крізь ротори проходить більше свіжого повітря, тому ефективність гвинтів зростає порівняно з висінням.</li>
+          </ul>
+          <div class="callout callout-warn"><strong>Вихід із VRS:</strong> додавання газу погіршує падіння! Спочатку відхили стик крену (Roll) або тангажу (Pitch) убік у чисте повітря — і лише потім додай газ.</div>
+          <p class="small"><strong>Програма симулятора (30–50 годин у Velocidrone / Liftoff / Uncrashed):</strong> лівий стик керує газом (Throttle) і рисканням (Yaw), правий — тангажем (Pitch) і креном (Roll). Починай з утримання висоти в режимі <code>Angle</code>, потім переходь у ручний режим <code>Acro</code> (координовані повороти <code>Roll + Yaw</code>).</p>
+          <a class="video-link" href="https://www.youtube.com/watch?v=3ZPLDRFWsD8" target="_blank" rel="noopener">
+            <span class="video-icon">▶</span>
+            <span>Поширені проблеми керування FPV Дроном у новачків — Є-Дрон</span>
+          </a>
+          <a class="video-link" href="https://www.youtube.com/watch?v=6BockiWs7fw" target="_blank" rel="noopener">
+            <span class="video-icon">▶</span>
+            <span>Вправа яка навчить тебе зависати на FPV дроні — Maysterfly</span>
+          </a>
+          <button class="done-btn" onclick="toggleDone('1.3')">Позначити вивченим</button>
+        </div>
+      </article>
+    </div>
+
+    <!-- ЛЕКЦІЯ 2 -->
+    <div id="lecture-2" style="display:none">
+      <article class="lesson-card open" data-lesson="2.1">
+        <button class="lesson-head" onclick="toggleLesson(this)">
+          <div>
+            <div class="eyebrow" style="margin-bottom:2px">Пункт 2.1 · ВМГ</div>
+            <h3>Безколекторні двигуни BLDC та пропелери</h3>
+          </div>
+          <span class="badge badge-info" id="badge-2.1">Нове</span>
+        </button>
+        <div class="lesson-body">
+          <ul>
+            <li><strong>BLDC Outrunner (12N14P):</strong> нерухомий внутрішній статор із мідними котушками (12 зубців — 12N) та зовнішній ротор-дзвін із постійними магнітами (14 полюсів — 14P).</li>
+            <li><strong>Магнітні полюси (14):</strong> задаються у Betaflight для коректного розрахунку реальних обертів (<code>eRPM</code>) у протоколі Bidirectional DShot.</li>
+            <li><strong>Пропелери:</strong> <code>51466</code> (5.1" діаметр, 4.6" крок, 3 лопаті) або <code>7×3.5×3</code> (7" діаметр, 3.5" крок, 3 лопаті).</li>
+          </ul>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>Параметр</th><th>2207 · 1850KV</th><th>2807 · 1300KV</th></tr></thead>
+              <tbody>
+                <tr><td>Статор (діаметр × висота)</td><td>22 × 7 мм</td><td>28 × 7 мм</td></tr>
+                <tr><td>KV (об/хв на 1 В без нав.)</td><td>1850 KV</td><td>1300 KV</td></tr>
+                <tr><td>Оберти на 6S (22.2 В)</td><td>41 070 об/хв</td><td>28 860 об/хв</td></tr>
+                <tr><td>Типовий гвинт</td><td>5" FPV</td><td>7" Long-Range</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <a class="video-link" href="https://www.youtube.com/watch?v=hLtEWlq-7uY" target="_blank" rel="noopener">
+            <span class="video-icon">▶</span>
+            <span>Анатомія дрона. З чого зроблений FPV коптер — Є-Дрон</span>
+          </a>
+          <button class="done-btn" onclick="toggleDone('2.1')">Позначити вивченим</button>
+        </div>
+      </article>
+
+      <article class="lesson-card" data-lesson="2.2">
+        <button class="lesson-head" onclick="toggleLesson(this)">
+          <div>
+            <div class="eyebrow" style="margin-bottom:2px">Пункт 2.2 · Електронний стек</div>
+            <h3>4-в-1 ESC, польотний контролер FC і конденсатор</h3>
+          </div>
+          <span class="badge badge-info" id="badge-2.2">Нове</span>
+        </button>
+        <div class="lesson-body">
+          <ul>
+            <li><strong>4-в-1 ESC:</strong> перетворює постійний струм батареї на трифазний змінний для 4 моторів. Прошивки: <code>BLHeli_32</code> / <code>AM32</code> / <code>Bluejay</code>. Протокол: <code>DShot600</code> (для циклу ПІД 8 кГц) + <strong>Bidirectional DShot</strong> для RPM-фільтрації.</li>
+            <li><strong>Вхідний Low-ESR конденсатор (1000 µF, 35V/50V):</strong> паяється короткими ніжками паралельно силовим контактам <code>+</code> і <code>−</code> ESC, щоб гасити індуктивні сплески під час гальмування моторів (Active Braking).</li>
+            <li><strong>Периферія FC:</strong> гіроскоп <code>ICM-42688-P</code> (SPI, 8 кГц), барометр <code>DPS310 / BMP280</code> (прикривати поролоном!), стабілізатори <code>BEC 5V</code> і <code>BEC 9V/10V</code>.</li>
+          </ul>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>MCU</th><th>Частота</th><th>Flash</th><th>Особливість</th></tr></thead>
+              <tbody>
+                <tr><td>STM32F405RGT6</td><td>168 МГц</td><td>1 МБ</td><td>Масовий стандарт</td></tr>
+                <tr><td>STM32F722RET6</td><td>216 МГц</td><td>512 КБ</td><td>Вбудована інверсія UART</td></tr>
+                <tr><td>STM32H743VIT6</td><td>480 МГц</td><td>2 МБ</td><td>Великий запас під ArduCopter</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <a class="video-link" href="https://www.youtube.com/watch?v=yJxMRLE3dVI" target="_blank" rel="noopener">
+            <span class="video-icon">▶</span>
+            <span>Налаштування Betaflight + прошивка ESC (BLHeli32, Bluejay) — recopter</span>
+          </a>
+          <button class="done-btn" onclick="toggleDone('2.2')">Позначити вивченим</button>
+        </div>
+      </article>
+
+      <article class="lesson-card" data-lesson="2.3">
+        <button class="lesson-head" onclick="toggleLesson(this)">
+          <div>
+            <div class="eyebrow" style="margin-bottom:2px">Пункт 2.3 · Живлення</div>
+            <h3>LiPo («спринтер») проти Li-Ion 21700 («марафонець»)</h3>
+          </div>
+          <span class="badge badge-info" id="badge-2.3">Нове</span>
+        </button>
+        <div class="lesson-body">
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>Параметр (на комірку)</th><th>LiPo</th><th>Li-Ion 21700 (Molicel P45B)</th></tr></thead>
+              <tbody>
+                <tr><td>Номінальна напруга</td><td>3.70 В</td><td>3.60 В</td></tr>
+                <tr><td>Повний заряд</td><td>4.20 В</td><td>4.20 В</td></tr>
+                <tr><td>Поріг посадки</td><td>3.50 В</td><td>2.80–3.00 В</td></tr>
+                <tr><td>Зберігання (Storage)</td><td>3.80–3.85 В</td><td>3.60–3.70 В</td></tr>
+                <tr><td>Струмовіддача / енергія</td><td>75C–150C (5" FPV)</td><td>~220–260 Вт·год/кг (7"–10")</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout">
+            <strong>Приклад розрахунку 6S2P (Molicel INR-21700-P45B, 4500 мА·год, 45 А):</strong><br>
+            • Напруга: 6 × 3.6 В = <strong>21.6 В</strong> (повний заряд: 25.2 В)<br>
+            • Ємність: 2 × 4.5 А·год = <strong>9.0 А·год</strong><br>
+            • Енергія: 21.6 В × 9.0 А·год = <strong>194.4 Вт·год</strong><br>
+            • Макс. струм: 2 × 45 А = <strong>90 А</strong>
+          </div>
+          <a class="video-link" href="https://www.youtube.com/watch?v=ihgYXcqlXcc" target="_blank" rel="noopener">
+            <span class="video-icon">▶</span>
+            <span>Li-ion 6S 4000mAh акумулятор своїми руками — Є-Дрон</span>
+          </a>
+          <button class="done-btn" onclick="toggleDone('2.3')">Позначити вивченим</button>
+        </div>
+      </article>
+
+      <article class="lesson-card" data-lesson="2.4">
+        <button class="lesson-head" onclick="toggleLesson(this)">
+          <div>
+            <div class="eyebrow" style="margin-bottom:2px">Пункт 2.4 · Інтерактивна схема</div>
+            <h3>Бортова периферія та розпіновка (ELRS, VTX, GNSS)</h3>
+          </div>
+          <span class="badge badge-info" id="badge-2.4">Нове</span>
+        </button>
+        <div class="lesson-body">
+          <p class="small muted">Натисни на будь-який блок схеми нижче, щоб побачити правило підключення та протокол:</p>
+          <div class="svg-box">
+            <svg viewBox="0 0 360 355" aria-label="Схема підключення FPV стека">
+              <!-- Lines -->
+              <line x1="180" y1="46" x2="180" y2="66" stroke="#ef4444" stroke-width="3"/>
+              <line x1="180" y1="104" x2="180" y2="124" stroke="#f59e0b" stroke-width="3"/>
+              <line x1="180" y1="170" x2="180" y2="196" stroke="#22d3ee" stroke-width="3"/>
+              <!-- ESC -> Motors -->
+              <line x1="274" y1="147" x2="300" y2="147" stroke="#94a3b8" stroke-width="2.5"/>
+              <!-- Cam -> FC -->
+              <line x1="88" y1="220" x2="112" y2="220" stroke="#fbbf24" stroke-width="2.5"/>
+              <!-- FC -> VTX -->
+              <line x1="248" y1="220" x2="274" y2="220" stroke="#22d3ee" stroke-width="2.5"/>
+              <!-- ELRS -> FC -->
+              <line x1="88" y1="266" x2="112" y2="266" stroke="#10b981" stroke-width="2.5"/>
+              <!-- GNSS -> FC -->
+              <line x1="180" y1="296" x2="180" y2="313" stroke="#a78bfa" stroke-width="2.5"/>
+
+              <!-- Battery -->
+              <g class="node-clickable" onclick="selectWire('bat')">
+                <rect x="86" y="10" width="188" height="36" rx="10" fill="#7f1d1d" stroke="#ef4444" stroke-width="2"/>
+                <text x="180" y="33" text-anchor="middle" fill="#fef2f2" font-size="12" font-weight="700">АКУМУЛЯТОР LiPo / Li-Ion 6S</text>
+              </g>
+              <!-- Cap -->
+              <g class="node-clickable" onclick="selectWire('cap')">
+                <rect x="98" y="66" width="164" height="38" rx="9" fill="#451a03" stroke="#f59e0b" stroke-width="2"/>
+                <text x="180" y="83" text-anchor="middle" fill="#fef3c7" font-size="11" font-weight="700">Конденсатор Low-ESR</text>
+                <text x="180" y="97" text-anchor="middle" fill="#fde68a" font-size="10">1000 µF · 35V / 50V</text>
+              </g>
+              <!-- ESC -->
+              <g class="node-clickable" onclick="selectWire('esc')">
+                <rect x="86" y="124" width="188" height="46" rx="11" fill="#1e293b" stroke="#22d3ee" stroke-width="2"/>
+                <text x="180" y="144" text-anchor="middle" fill="#eef2f9" font-size="12.5" font-weight="700">4-в-1 ESC (Регулятор)</text>
+                <text x="180" y="160" text-anchor="middle" fill="#93a4c3" font-size="10">VBAT · GND · S1–S4 · CURR</text>
+              </g>
+              <!-- Motors -->
+              <g class="node-clickable" onclick="selectWire('esc')">
+                <rect x="300" y="127" width="52" height="40" rx="8" fill="#0f172a" stroke="#94a3b8" stroke-width="1.5"/>
+                <text x="326" y="144" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="700">M1–M4</text>
+                <text x="326" y="158" text-anchor="middle" fill="#94a3b8" font-size="9">3 фази</text>
+              </g>
+              <!-- FC -->
+              <g class="node-clickable" onclick="selectWire('fc')">
+                <rect x="112" y="196" width="136" height="100" rx="12" fill="#0c4a6e" stroke="#38bdf8" stroke-width="2.5"/>
+                <text x="180" y="218" text-anchor="middle" fill="#f0f9ff" font-size="12.5" font-weight="800">FC (STM32)</text>
+                <text x="180" y="236" text-anchor="middle" fill="#bae6fd" font-size="9.5">VIN / VOUT · 9V/5V</text>
+                <text x="180" y="253" text-anchor="middle" fill="#bae6fd" font-size="9.5">RX2 ← TX | TX2 → RX</text>
+                <text x="180" y="270" text-anchor="middle" fill="#bae6fd" font-size="9.5">RX3/TX3 · SDA/SCL</text>
+                <text x="180" y="286" text-anchor="middle" fill="#7dd3fc" font-size="9">ICM-42688-P · Baro</text>
+              </g>
+              <!-- Camera -->
+              <g class="node-clickable" onclick="selectWire('vtx')">
+                <rect x="8" y="200" width="80" height="40" rx="9" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+                <text x="48" y="218" text-anchor="middle" fill="#fef3c7" font-size="11" font-weight="700">Камера</text>
+                <text x="48" y="232" text-anchor="middle" fill="#fde68a" font-size="9">→ VIN</text>
+              </g>
+              <!-- VTX -->
+              <g class="node-clickable" onclick="selectWire('vtx')">
+                <rect x="274" y="196" width="80" height="52" rx="9" fill="#1e293b" stroke="#22d3ee" stroke-width="2"/>
+                <text x="314" y="216" text-anchor="middle" fill="#ecfeff" font-size="11" font-weight="700">VTX</text>
+                <text x="314" y="230" text-anchor="middle" fill="#a5f3fc" font-size="9">9V/10V BEC</text>
+                <text x="314" y="242" text-anchor="middle" fill="#67e8f9" font-size="8.5">Tramp/SA/MSP</text>
+              </g>
+              <!-- ELRS -->
+              <g class="node-clickable" onclick="selectWire('elrs')">
+                <rect x="8" y="248" width="80" height="44" rx="9" fill="#064e3b" stroke="#10b981" stroke-width="2"/>
+                <text x="48" y="267" text-anchor="middle" fill="#d1fae5" font-size="11" font-weight="700">ELRS / RX</text>
+                <text x="48" y="281" text-anchor="middle" fill="#6ee7b7" font-size="9">CRSF · UART2</text>
+              </g>
+              <!-- GNSS -->
+              <g class="node-clickable" onclick="selectWire('gnss')">
+                <rect x="86" y="313" width="188" height="36" rx="10" fill="#2e1065" stroke="#a78bfa" stroke-width="2"/>
+                <text x="180" y="330" text-anchor="middle" fill="#f5f3ff" font-size="11" font-weight="700">GNSS u-blox M9N / M10 + Компас</text>
+                <text x="180" y="343" text-anchor="middle" fill="#ddd6fe" font-size="9">UART3 (UBX) · I2C (SDA/SCL)</text>
+              </g>
+            </svg>
+            <div class="wire-info" id="wireInfo"><strong>Правило UART:</strong> <code>TX</code> одного пристрою завжди з'єднується з <code>RX</code> іншого (перехресно!). Натисни будь-який блок вище для деталей.</div>
+          </div>
+          <a class="video-link" href="https://www.youtube.com/watch?v=75SbiwqW7DM" target="_blank" rel="noopener">
+            <span class="video-icon">▶</span>
+            <span>FPV Дрон своїми руками. Частина 1. Збираємо і паяємо — Є-Дрон</span>
+          </a>
+          <button class="done-btn" onclick="toggleDone('2.4')">Позначити вивченим</button>
+        </div>
+      </article>
+
+      <article class="lesson-card" data-lesson="2.5">
+        <button class="lesson-head" onclick="toggleLesson(this)">
+          <div>
+            <div class="eyebrow" style="margin-bottom:2px">Пункт 2.5 · Практикум</div>
+            <h3>7 правил безпечної збірки та діагностика</h3>
+          </div>
+          <span class="badge badge-info" id="badge-2.5">Нове</span>
+        </button>
+        <div class="lesson-body">
+          <ol style="padding-left:18px; font-size:14.5px;">
+            <li>Шліфування торців карбону наждачкою <strong>P400–P600 у воді</strong> (карбон проводить струм і перерізає ізоляцію).</li>
+            <li>Синій фіксатор різьби <strong>Loctite 243</strong> тільки на металевих з'єднаннях (ніколи на пластику).</li>
+            <li>Візуальний контроль довжини гвинтів моторів (<strong>зазор 1–2 мм</strong> до мідних обмоток статора).</li>
+            <li>Пайка силових дротів при <strong>380–400°C</strong> припоєм <code>Sn63Pb37</code>, короткі ізольовані ніжки конденсатора 1000 µF.</li>
+            <li>Нумерація моторів у Betaflight: 1 — задній правий, 2 — передній правий, 3 — задній лівий, 4 — передній лівий (Props In / Props Out).</li>
+            <li>Продзвонювання мультиметром <code>+</code> і <code>−</code> роз'єму XT60 (короткий імпульс і тиша — норма; постійний писк — КЗ).</li>
+            <li>Перше подання живлення виключно через струмообмежувач <strong>Smoke Stopper</strong>.</li>
+          </ol>
+          <a class="video-link" href="https://www.youtube.com/watch?v=NlzVfn5iKSE" target="_blank" rel="noopener">
+            <span class="video-icon">▶</span>
+            <span>FPV Дрон своїми руками. Частина 2. Налаштування і перший політ — Є-Дрон</span>
+          </a>
+          <div class="btn-row-2">
+            <button class="btn" onclick="switchTab('practice')">Відкрити чекліст</button>
+            <button class="done-btn" style="margin-top:10px" onclick="toggleDone('2.5')">Позначити вивченим</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- VIEW 3: ПРАКТИКУМ -->
+  <section id="view-practice" class="view">
+    <div class="card">
+      <div class="eyebrow">Лабораторний чекліст</div>
+      <h2>7 правил безпечної збірки</h2>
+      <div class="progress-bar"><div class="progress-fill" id="safetyFill"></div></div>
+      <div class="small muted" id="safetyText">0 з 7 виконано</div>
+      <div id="safetyList" style="margin-top:6px"></div>
+      <button class="btn" onclick="resetSafety()">Скинути галочки</button>
+    </div>
+
+    <div class="card">
+      <div class="eyebrow">Етап 1 · норматив 30–50 годин</div>
+      <h2>Трекер симулятора</h2>
+      <p class="small muted">Velocidrone / Liftoff / Uncrashed. Рекомендований маршрут: <code>Angle</code> → <code>Acro</code> (координовані повороти Roll + Yaw).</p>
+      <div style="display:flex; justify-content:space-between; align-items:baseline;">
+        <span style="font-size:28px; font-weight:800; color:var(--accent);" id="simHoursVal">0.0 год</span>
+        <span class="small muted" id="simStageLabel">Старт · Angle</span>
+      </div>
+      <div class="progress-bar"><div class="progress-fill" id="simFill"></div></div>
+      <div class="btn-row">
+        <button class="btn" onclick="addSim(0.5)">+0.5 год</button>
+        <button class="btn btn-primary" onclick="addSim(1)">+1 год</button>
+        <button class="btn" onclick="addSim(2)">+2 год</button>
+      </div>
+      <div class="btn-row-2">
+        <button class="btn" onclick="addSim(-0.5)">−0.5 год</button>
+        <button class="btn" onclick="resetSim()">Скинути</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="eyebrow">Швидке повторення</div>
+      <h2>Флешкартки</h2>
+      <div class="flashcard" onclick="flipCard()" id="flashcard">
+        <div class="badge badge-info" id="flashCounter" style="margin-bottom:8px">1 / 8</div>
+        <div class="flash-q" id="flashQ"></div>
+        <div class="flash-a" id="flashA" style="display:none"></div>
+      </div>
+      <div class="btn-row-2">
+        <button class="btn" onclick="prevCard()">← Попередня</button>
+        <button class="btn btn-primary" onclick="nextCard()">Наступна →</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="eyebrow">Самоперевірка</div>
+      <h2>Міні-тест (Модуль 1)</h2>
+      <div id="quizBox"></div>
+    </div>
+  </section>
+
+  <!-- VIEW 4: ІНСТРУМЕНТИ -->
+  <section id="view-tools" class="view">
+    <div class="card">
+      <div class="eyebrow">Калькулятор батареї</div>
+      <h2>Збірки LiPo / Li-Ion</h2>
+      <div class="btn-row-2" style="margin-top:6px; margin-bottom:6px">
+        <button class="btn" style="margin-top:0" onclick="applyBatPreset('p45b')">Molicel P45B 6S2P</button>
+        <button class="btn" style="margin-top:0" onclick="applyBatPreset('lipo6s')">LiPo 6S 1300mAh</button>
+      </div>
+      <div class="form-grid">
+        <label class="field">Хімія
+          <select id="batChem" onchange="calcBattery()">
+            <option value="liion">Li-Ion 21700 (3.60 В)</option>
+            <option value="lipo">LiPo (3.70 В)</option>
+          </select>
+        </label>
+        <label class="field">Кількість S (послідовно)
+          <input type="number" id="batS" min="1" max="14" value="6" oninput="calcBattery()">
+        </label>
+        <label class="field">Кількість P (паралельно)
+          <input type="number" id="batP" min="1" max="8" value="2" oninput="calcBattery()">
+        </label>
+        <label class="field">Ємність 1 елемента (мА·год)
+          <input type="number" id="batMah" min="100" max="20000" step="100" value="4500" oninput="calcBattery()">
+        </label>
+        <label class="field" style="grid-column:1 / -1">Макс. струм 1 елемента (А)
+          <input type="number" id="batAmp" min="1" max="300" step="1" value="45" oninput="calcBattery()">
+        </label>
+      </div>
+      <div class="result-grid" id="batResults"></div>
+    </div>
+
+    <div class="card">
+      <div class="eyebrow">Калькулятор ВМГ</div>
+      <h2>Оберти двигуна (KV × V)</h2>
+      <div class="btn-row-2" style="margin-top:6px; margin-bottom:6px">
+        <button class="btn" style="margin-top:0" onclick="applyMotorPreset(1850, 6)">2207 · 1850KV (6S)</button>
+        <button class="btn" style="margin-top:0" onclick="applyMotorPreset(1300, 6)">2807 · 1300KV (6S)</button>
+      </div>
+      <div class="form-grid">
+        <label class="field">KV двигуна
+          <input type="number" id="motKV" min="100" max="30000" step="50" value="1850" oninput="calcMotor()">
+        </label>
+        <label class="field">Кількість S (LiPo 3.7 В)
+          <input type="number" id="motS" min="1" max="12" value="6" oninput="calcMotor()">
+        </label>
+      </div>
+      <div class="result-grid" id="motResults"></div>
+      <p class="small muted" style="margin-top:8px; margin-bottom:0">Для схеми <code>12N14P</code> у Betaflight вказуй <strong>14 магнітних полюсів</strong>, щоб коректно рахувались реальні оберти (eRPM) у Bidirectional DShot.</p>
+    </div>
+
+    <div class="card">
+      <div class="eyebrow">iPhone / Safari</div>
+      <h2>Як додати на екран «Додому»</h2>
+      <ol style="padding-left:18px; font-size:14px; margin:6px 0 0;">
+        <li>Відкрий HTTPS-посилання на цей файл у браузері <strong>Safari</strong>.</li>
+        <li>Натисни іконку <strong>«Поділитися»</strong> (квадрат зі стрілкою вгору).</li>
+        <li>Вибери <strong>«На Початковий екран»</strong> (Add to Home Screen) → <strong>«Додати»</strong>.</li>
+      </ol>
+      <p class="small muted" style="margin-top:8px; margin-bottom:0">Щоб не втратити прогрес при очищенні кешу Safari, періодично експортуй копію нижче.</p>
+    </div>
+
+    <div class="card">
+      <div class="eyebrow">Резервна копія</div>
+      <h2>Експорт та імпорт прогресу (JSON)</h2>
+      <textarea id="jsonArea" rows="3" placeholder="Тут з'явиться JSON або встав сюди збережений рядок..."></textarea>
+      <div class="btn-row-2">
+        <button class="btn btn-primary" onclick="exportProgress()">Експортувати</button>
+        <button class="btn" onclick="importProgress()">Імпортувати</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<nav class="tabbar">
+  <button class="tab-btn active" data-tab="roadmap" onclick="switchTab('roadmap')">
+    <span class="ico">🗺️</span><span>Роадмапа</span>
+  </button>
+  <button class="tab-btn" data-tab="lectures" onclick="switchTab('lectures')">
+    <span class="ico">📘</span><span>Лекції</span>
+  </button>
+  <button class="tab-btn" data-tab="practice" onclick="switchTab('practice')">
+    <span class="ico">🛠️</span><span>Практикум</span>
+  </button>
+  <button class="tab-btn" data-tab="tools" onclick="switchTab('tools')">
+    <span class="ico">🧮</span><span>Інструменти</span>
+  </button>
+</nav>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const STORAGE_KEY = "uav_lobarova_pwa_v1";
+const DEFAULT_STATE = {
+  theme: "dark",
+  done: {},
+  safety: {},
+  simHours: 0
+};
+let state = loadState();
+
+const ROADMAP = [
+  { num: 1, title: "Фізика польоту, класифікація та симулятори", status: "ready", label: "Готово · Лекція 1", desc: "Конструктивні схеми (квадро-, гекса-, октокоптери, X8), геометрії рам (True-X, Deadcat), 4 канали (Throttle, Pitch, Roll, Yaw), CW/CCW, Ground Effect, VRS, propwash, translational lift, 30–50 год у Velocidrone/Liftoff/Uncrashed (Angle → Acro)." },
+  { num: 2, title: "Апаратна архітектура, силова установка та збірка", status: "ready", label: "Готово · Лекція 2", desc: "BLDC Outrunner 12N14P, KV, пропелери, 4-в-1 ESC (BLHeli_32/AM32/Bluejay, DShot600, Bidirectional DShot, конденсатор Low-ESR), LiPo та Li-Ion 18650/21700 (6S1P/6S2P/6S3P), FC STM32 (F405/F722/H743), IMU/барометри, ELRS/Crossfire, відео, u-blox M9N/M10, пайка, мультиметр і Smoke Stopper." },
+  { num: 3, title: "Прошивки автопілотів, фільтрація та ПІД", status: "plan", label: "Далі", desc: "Betaflight / INAV / ArduCopter, порти UART, CRSF, Bidirectional DShot, RPM-фільтрація, логи Blackbox (FFT, Notch-фільтри), налаштування P/I/D/FeedForward та GPS Rescue / RTH." },
+  { num: 4, title: "Радіозв'язок, відеолінії та основи РЕБ/РЕР", status: "plan", label: "У плані", desc: "Діапазони 433/868/915 МГц, 1.2/2.4/5.8 ГГц, зона Френеля, поляризація (лінійна, RHCP/LHCP), Link Budget, протоколи ELRS (LoRa/FHSS) та MAVLink, аналіз спектра SDR/TinySA." },
+  { num: 5, title: "Embedded-розробка, PCB та бортові обчислення", status: "plan", label: "У плані", desc: "KiCad/Altium, DC-DC, LC-фільтри, програмування STM32 (C/C++, DMA, SPI, UART, DroneCAN, ChibiOS/FreeRTOS), кватерніони, фільтр Маджвіка, EKF3, Raspberry Pi / NVIDIA Jetson, VIO / Optical Flow." },
+  { num: 6, title: "Стендові та льотні випробування, валідація", status: "plan", label: "У плані", desc: "Моторні стенди (тяга, струм, ефективність г/Вт), SITL/HIL-тестування, передпольотні чеклісти, протоколи обльоту та постпольотний аналіз телеметрії." }
+];
+
+const SAFETY_RULES = [
+  "Шліфування торців карбону наждачкою P400–P600 у воді (карбон проводить струм і перерізає ізоляцію дротів)",
+  "Синій фіксатор різьби Loctite 243 тільки на металевих з'єднаннях (ніколи на пластику)",
+  "Візуальний контроль довжини гвинтів моторів (зазор 1–2 мм до мідних обмоток статора)",
+  "Пайка силових дротів при 380–400°C припоєм Sn63Pb37 та короткі ізольовані ніжки конденсатора 1000 µF",
+  "Перевірка нумерації моторів у Betaflight (1 — задн. прав., 2 — передн. прав., 3 — задн. лів., 4 — передн. лів.)",
+  "Продзвонювання мультиметром + і − роз'єму XT60 (короткий імпульс і тиша — норма; постійний писк — КЗ)",
+  "Перше подання живлення виключно через струмообмежувач Smoke Stopper"
+];
+
+const LESSONS_ALL = ["1.1", "1.2", "1.3", "2.1", "2.2", "2.3", "2.4", "2.5"];
+
+const MANEUVERS = {
+  hover: { m1: "norm", m2: "norm", m3: "norm", m4: "norm", text: "<strong>Висіння:</strong> усі 4 мотори працюють однаково. Реактивні моменти діагональних пар (M1, M4 CW та M2, M3 CCW) взаємно компенсують один одного." },
+  throttle: { m1: "up", m2: "up", m3: "up", m4: "up", text: "<strong>Газ (Throttle ↑):</strong> усі 4 мотори синхронно прискорюються — сумарна вертикальна тяга зростає." },
+  pitch: { m1: "up", m2: "down", m3: "up", m4: "down", text: "<strong>Тангаж уперед (Pitch ↑):</strong> задні мотори (M1, M3) прискорюються, передні (M2, M4) сповільнюються — ніс нахиляється вперед." },
+  roll: { m1: "down", m2: "down", m3: "up", m4: "up", text: "<strong>Крен праворуч (Roll →):</strong> ліві мотори (M3, M4) прискорюються, праві (M1, M2) сповільнюються — борт крениться праворуч." },
+  yaw: { m1: "down", m2: "up", m3: "up", m4: "down", text: "<strong>Рискання праворуч (Yaw ↻):</strong> пара CCW (M2, M3) прискорюється, пара CW (M1, M4) сповільнюється — ніс розвертається праворуч на місці." }
+};
+
+const WIRE_DETAILS = {
+  bat: "<strong>Акумулятор 6S:</strong> LiPo (ном. 22.2 В, заряд 25.2 В) або Li-Ion (ном. 21.6 В, заряд 25.2 В). Підключається через XT60; перед першим стартом продзвонити + і − мультиметром!",
+  cap: "<strong>Вхідний Low-ESR конденсатор (1000 µF, 35V/50V):</strong> паяється короткими ізольованими ніжками паралельно + і − ESC. Поглинає сплески напруги при Active Braking.",
+  esc: "<strong>4-в-1 ESC:</strong> перетворює DC у 3-фазний струм для моторів M1–M4. Прошивки BLHeli_32 / AM32 / Bluejay, протокол DShot600 + Bidirectional DShot. З'єднується з FC шлейфом (VBAT, GND, S1–S4, CURR).",
+  fc: "<strong>Польотний контролер (FC):</strong> STM32 F405 / F722 / H743, гіроскоп ICM-42688-P (SPI 8 кГц), барометр DPS310/BMP280 (прикривати поролоном), BEC 5V і 9V/10V.",
+  vtx: "<strong>FPV-камера + VTX:</strong> відеосигнал іде Камера → VIN, потім VOUT → VTX. Живлення VTX від стабілізатора 9V/10V BEC; керування по SmartAudio, IRC Tramp або MSP DisplayPort.",
+  elrs: "<strong>Приймач ELRS / TBS Crossfire:</strong> протокол CRSF, живлення 5V/GND. <u>Правило UART:</u> TX приймача йде на RX2 контролера, RX приймача — на TX2 контролера!",
+  gnss: "<strong>GNSS u-blox M9N / M10 + компас:</strong> UART3 (протокол UBX) + шина I2C (SDA/SCL) для компаса. Виноситься на стійку подалі від силових дротів і антени VTX для GPS Rescue."
+};
+
+const FLASHCARDS = [
+  { q: "Чим відрізняється БПЛА від БАС?", a: "БПЛА — це сам борт (як авто), а БАС — весь комплекс: борт + пульт, окуляри/монітор, антени + радіолінія." },
+  { q: "Які дії при потраплянні у вихрове кільце (VRS)?", a: "Не додавати газ одразу! Відхилити стик Pitch або Roll убік у чисте повітря, потім додати газ." },
+  { q: "Що означає маркування 2207 1850KV?", a: "Статор 22 мм діаметром і 7 мм висотою; 1850 об/хв на 1 В без навантаження (41 070 об/хв на 6S 22.2 В)." },
+  { q: "Скільки магнітних полюсів ставити в Betaflight для 12N14P?", a: "14 магнітних полюсів — для правильного розрахунку реальних обертів (eRPM) у Bidirectional DShot." },
+  { q: "Як підключити UART приймача ELRS до FC?", a: "Перехресно: TX приймача → RX контролера, RX приймача → TX контролера (протокол CRSF)." },
+  { q: "Навіщо потрібен конденсатор 1000 µF Low-ESR на ESC?", a: "Поглинає індуктивні сплески напруги під час активного гальмування моторів (Active Braking)." },
+  { q: "Який поріг посадки у LiPo проти Li-Ion 21700?", a: "LiPo: 3.50 В/комірку (зберігання 3.80–3.85 В). Li-Ion: 2.80–3.00 В/комірку (зберігання 3.60–3.70 В)." },
+  { q: "Який показник нормальний при продзвонюванні XT60?", a: "Короткий імпульс (заряд конденсатора) і тиша. Постійний писк означає коротке замикання!" }
+];
+
+const QUIZ = [
+  { q: "1. Яка пара моторів прискорюється для нахилу носа вперед (Pitch ↑)?", opts: ["Передні (M2, M4)", "Задні (M1, M3)", "Праві (M1, M2)"], ans: 1, exp: "Задні мотори (M1, M3) штовхають хвіст угору, і ніс нахиляється вперед." },
+  { q: "2. Для розвороту носа праворуч на місці (Yaw ↻) прискорюється пара:", opts: ["CW (M1, M4)", "CCW (M2, M3)", "Усі чотири однаково"], ans: 1, exp: "Прискорення пари CCW (M2, M3) створює реактивний момент, що повертає корпус за годинниковою стрілкою." },
+  { q: "3. Що означає маркування пропелера 51466?", opts: ["5.1\" діаметр, 4.6\" крок, 3 лопаті", "5\" діаметр, 14\" крок, 6 лопатей", "51 мм статор, 4.6 г вага"], ans: 0, exp: "51466 — це 5.1\" діаметр, 4.6\" геометричний крок і 3 лопаті." },
+  { q: "4. Яка енергія у збірки 6S2P на Molicel P45B (3.6 В, 4.5 А·год)?", opts: ["97.2 Вт·год", "194.4 Вт·год", "226.8 Вт·год"], ans: 1, exp: "6 × 3.6 В = 21.6 В; 2 × 4.5 А·год = 9.0 А·год; 21.6 × 9.0 = 194.4 Вт·год." },
+  { q: "5. Чому торці карбонової рами шліфують P400–P600 у воді?", opts: ["Для зменшення ваги", "Щоб не було пилу та гострих країв, що ріжуть дроти", "Щоб краще клеївся пластик"], ans: 1, exp: "Карбон проводить струм і перерізає ізоляцію дротів; шліфування у воді прибирає небезпечний пил і задирки." },
+  { q: "6. Куди дозволено наносити синій фіксатор різьби Loctite 243?", opts: ["Лише на металеві різьбові з'єднання", "На пластикові нейлонові стійки", "На контакти XT60"], ans: 0, exp: "Loctite 243 використовується лише на металі — пластик від нього руйнується." },
+  { q: "7. У якому режимі симулятора виконують координовані повороти Roll + Yaw?", opts: ["Horizon", "Acro (ручний)", "Angle"], ans: 1, exp: "Починають з утримання висоти в Angle, а далі переходять у ручний режим Acro." },
+  { q: "8. Який пристрій обов'язковий при першому ввімкненні дрона?", opts: ["Кейс для батарей", "Smoke Stopper", "Барометр"], ans: 1, exp: "Smoke Stopper обмежує струм і рятує стек від вигоряння у разі непоміченого КЗ." }
+];
+
+let flashIdx = 0;
+let flashOpen = false;
+let quizState = {};
+
+function loadState() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return structuredClone(DEFAULT_STATE);
+    return { ...structuredClone(DEFAULT_STATE), ...JSON.parse(raw) };
+  } catch {
+    return structuredClone(DEFAULT_STATE);
+  }
+}
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {}
+}
+function showToast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.classList.add("show");
+  clearTimeout(showToast._t);
+  showToast._t = setTimeout(() => el.classList.remove("show"), 2000);
+}
+
+function applyTheme() {
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeToggle").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  document.getElementById("theme-color-meta").setAttribute("content", state.theme === "dark" ? "#0b1120" : "#f1f5f9");
+}
+document.getElementById("themeToggle").addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  saveState();
+  applyTheme();
+});
+
+function switchTab(name) {
+  document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+  document.getElementById("view-" + name).classList.add("active");
+  document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === name));
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function showLecture(num) {
+  document.getElementById("lecture-1").style.display = num === 1 ? "block" : "none";
+  document.getElementById("lecture-2").style.display = num === 2 ? "block" : "none";
+  document.getElementById("lecBtn1").classList.toggle("active", num === 1);
+  document.getElementById("lecBtn2").classList.toggle("active", num === 2);
+}
+
+function toggleLesson(btn) {
+  btn.closest(".lesson-card").classList.toggle("open");
+}
+
+function toggleDone(id) {
+  state.done[id] = !state.done[id];
+  saveState();
+  renderProgress();
+  showToast(state.done[id] ? `Пункт ${id} вивчено ✓` : `Позначку з ${id} знято`);
+}
+
+function renderRoadmap() {
+  const wrap = document.getElementById("roadmapList");
+  wrap.innerHTML = ROADMAP.map((s, i) => `
+    <div class="stage-item ${i < 2 ? "open" : ""}">
+      <button class="stage-head" onclick="this.parentElement.classList.toggle('open')">
+        <div style="display:flex; gap:10px; align-items:flex-start;">
+          <div class="stage-num">${s.num}</div>
+          <div>
+            <div style="font-weight:700; font-size:15px;">Етап ${s.num}. ${s.title}</div>
+            <div style="margin-top:4px;"><span class="badge ${s.status === "ready" ? "badge-ready" : "badge-plan"}">${s.label}</span></div>
+          </div>
+        </div>
+        <span class="muted">▾</span>
+      </button>
+      <div class="stage-body">${s.desc}</div>
+    </div>
+  `).join("");
+}
+
+function renderSafety() {
+  const list = document.getElementById("safetyList");
+  list.innerHTML = SAFETY_RULES.map((text, idx) => {
+    const checked = !!state.safety[idx];
+    return `<label class="check-item ${checked ? "checked" : ""}">
+      <input type="checkbox" ${checked ? "checked" : ""} onchange="toggleSafety(${idx}, this.checked)">
+      <span class="check-text small"><strong>${idx + 1}.</strong> ${text}</span>
+    </label>`;
+  }).join("");
+}
+function toggleSafety(idx, val) {
+  state.safety[idx] = val;
+  saveState();
+  renderSafety();
+  renderProgress();
+}
+function resetSafety() {
+  state.safety = {};
+  saveState();
+  renderSafety();
+  renderProgress();
+  showToast("Чекліст скинуто");
+}
+
+function addSim(delta) {
+  state.simHours = Math.max(0, Math.round((state.simHours + delta) * 10) / 10);
+  saveState();
+  renderProgress();
+}
+function resetSim() {
+  state.simHours = 0;
+  saveState();
+  renderProgress();
+  showToast("Години скинуто");
+}
+
+function renderProgress() {
+  let doneCount = 0;
+  LESSONS_ALL.forEach(id => {
+    const ok = !!state.done[id];
+    if (ok) doneCount++;
+    const badge = document.getElementById("badge-" + id);
+    if (badge) {
+      badge.textContent = ok ? "Вивчено ✓" : "Нове";
+      badge.className = "badge " + (ok ? "badge-ready" : "badge-info");
+    }
+    const card = document.querySelector(`.lesson-card[data-lesson="${id}"] .done-btn`);
+    if (card) {
+      card.textContent = ok ? "Вивчено ✓ (натисни, щоб зняти)" : "Позначити вивченим";
+      card.classList.toggle("is-done", ok);
+    }
+  });
+  const pct = Math.round((doneCount / LESSONS_ALL.length) * 100);
+  document.getElementById("overallProgressFill").style.width = pct + "%";
+  document.getElementById("overallProgressText").textContent = `Вивчено ${doneCount} з ${LESSONS_ALL.length} пунктів Лекцій 1–2 (${pct}%)`;
+  document.getElementById("statLessons").textContent = `${doneCount}/${LESSONS_ALL.length}`;
+
+  const sCount = SAFETY_RULES.filter((_, i) => state.safety[i]).length;
+  document.getElementById("statSafety").textContent = `${sCount}/7`;
+  document.getElementById("safetyFill").style.width = Math.round((sCount / 7) * 100) + "%";
+  document.getElementById("safetyText").textContent = `${sCount} з 7 виконано`;
+
+  document.getElementById("statSim").textContent = state.simHours.toFixed(1);
+  document.getElementById("simHoursVal").textContent = `${state.simHours.toFixed(1)} год`;
+  document.getElementById("simFill").style.width = Math.min(100, Math.round((state.simHours / 50) * 100)) + "%";
+  let lbl = "Старт · Angle";
+  if (state.simHours >= 50) lbl = "Ціль 50 год досягнуто!";
+  else if (state.simHours >= 30) lbl = "База 30 год є · Acro";
+  else if (state.simHours >= 10) lbl = "Перехід Angle → Acro";
+  document.getElementById("simStageLabel").textContent = lbl;
+}
+
+function setManeuver(key) {
+  document.querySelectorAll(".pill").forEach(p => p.classList.toggle("active", p.dataset.maneuver === key));
+  const m = MANEUVERS[key];
+  ["m1", "m2", "m3", "m4"].forEach(id => {
+    const mode = m[id];
+    const ring = document.getElementById(id + "-ring");
+    const blade = document.getElementById(id + "-blade");
+    const spd = document.getElementById(id + "-spd");
+    if (mode === "up") {
+      ring.setAttribute("stroke", "#10b981");
+      ring.setAttribute("fill", "rgba(16,185,129,0.22)");
+      blade.style.setProperty("--dur", "0.45s");
+      spd.setAttribute("fill", "#10b981");
+      spd.textContent = "ШВИДШЕ ↑";
+    } else if (mode === "down") {
+      ring.setAttribute("stroke", "#f59e0b");
+      ring.setAttribute("fill", "rgba(245,158,11,0.18)");
+      blade.style.setProperty("--dur", "2.6s");
+      spd.setAttribute("fill", "#f59e0b");
+      spd.textContent = "ПОВІЛЬНІШЕ ↓";
+    } else {
+      ring.setAttribute("stroke", "#22d3ee");
+      ring.setAttribute("fill", "rgba(34,211,238,0.12)");
+      blade.style.setProperty("--dur", "1.4s");
+      spd.setAttribute("fill", "#22d3ee");
+      spd.textContent = "НОРМА";
+    }
+  });
+  document.getElementById("maneuverDesc").innerHTML = m.text;
+}
+
+function selectWire(key) {
+  document.getElementById("wireInfo").innerHTML = WIRE_DETAILS[key];
+}
+
+function renderFlashcard() {
+  const c = FLASHCARDS[flashIdx];
+  document.getElementById("flashCounter").textContent = `${flashIdx + 1} / ${FLASHCARDS.length} · торкнись`;
+  document.getElementById("flashQ").textContent = c.q;
+  const ans = document.getElementById("flashA");
+  ans.textContent = c.a;
+  ans.style.display = flashOpen ? "block" : "none";
+}
+function flipCard() { flashOpen = !flashOpen; renderFlashcard(); }
+function nextCard() { flashIdx = (flashIdx + 1) % FLASHCARDS.length; flashOpen = false; renderFlashcard(); }
+function prevCard() { flashIdx = (flashIdx - 1 + FLASHCARDS.length) % FLASHCARDS.length; flashOpen = false; renderFlashcard(); }
+
+function renderQuiz() {
+  const box = document.getElementById("quizBox");
+  box.innerHTML = QUIZ.map((item, qi) => {
+    const picked = quizState[qi];
+    return `<div style="padding:10px 0; border-bottom:1px solid var(--border);">
+      <div style="font-weight:700; font-size:14.5px;">${item.q}</div>
+      ${item.opts.map((o, oi) => {
+        let cls = "quiz-opt";
+        if (picked !== undefined) {
+          if (oi === item.ans) cls += " correct";
+          else if (oi === picked) cls += " wrong";
+        }
+        return `<button class="${cls}" onclick="pickQuiz(${qi}, ${oi})">${o}</button>`;
+      }).join("")}
+      ${picked !== undefined ? `<div class="small muted" style="margin-top:6px;">${picked === item.ans ? "✓ Правильно. " : "✕ Неточно. "}${item.exp}</div>` : ""}
+    </div>`;
+  }).join("") + `<button class="btn" onclick="quizState={};renderQuiz()">Пройти тест заново</button>`;
+}
+function pickQuiz(qi, oi) {
+  quizState[qi] = oi;
+  renderQuiz();
+}
+
+function applyBatPreset(type) {
+  if (type === "p45b") {
+    document.getElementById("batChem").value = "liion";
+    document.getElementById("batS").value = 6;
+    document.getElementById("batP").value = 2;
+    document.getElementById("batMah").value = 4500;
+    document.getElementById("batAmp").value = 45;
+  } else {
+    document.getElementById("batChem").value = "lipo";
+    document.getElementById("batS").value = 6;
+    document.getElementById("batP").value = 1;
+    document.getElementById("batMah").value = 1300;
+    document.getElementById("batAmp").value = 130;
+  }
+  calcBattery();
+}
+
+function calcBattery() {
+  const chem = document.getElementById("batChem").value;
+  const s = Math.max(1, parseInt(document.getElementById("batS").value || 6, 10));
+  const p = Math.max(1, parseInt(document.getElementById("batP").value || 1, 10));
+  const mah = Math.max(0, parseFloat(document.getElementById("batMah").value || 0));
+  const amp = Math.max(0, parseFloat(document.getElementById("batAmp").value || 0));
+
+  const vNomCell = chem === "lipo" ? 3.7 : 3.6;
+  const vLandCell = chem === "lipo" ? 3.5 : 2.9;
+  const vStorCell = chem === "lipo" ? 3.82 : 3.65;
+
+  const vNom = s * vNomCell;
+  const vFull = s * 4.2;
+  const vLand = s * vLandCell;
+  const vStor = s * vStorCell;
+  const ah = (p * mah) / 1000;
+  const wh = vNom * ah;
+  const maxA = p * amp;
+
+  document.getElementById("batResults").innerHTML = `
+    <div class="res-box"><div class="res-val">${vNom.toFixed(1)} В</div><div class="res-lbl">Номінальна (${s}S)</div></div>
+    <div class="res-box"><div class="res-val">${vFull.toFixed(1)} В</div><div class="res-lbl">Повний заряд (4.2 В/ел)</div></div>
+    <div class="res-box"><div class="res-val">${ah.toFixed(1)} А·год</div><div class="res-lbl">Ємність (${p}P)</div></div>
+    <div class="res-box"><div class="res-val">${wh.toFixed(1)} Вт·год</div><div class="res-lbl">Енергія збірки</div></div>
+    <div class="res-box"><div class="res-val">${maxA.toFixed(0)} А</div><div class="res-lbl">Макс. струм (${p} × ${amp} А)</div></div>
+    <div class="res-box"><div class="res-val">${vLand.toFixed(1)} / ${vStor.toFixed(1)} В</div><div class="res-lbl">Посадка / Зберігання</div></div>
+  `;
+}
+
+function applyMotorPreset(kv, s) {
+  document.getElementById("motKV").value = kv;
+  document.getElementById("motS").value = s;
+  calcMotor();
+}
+function calcMotor() {
+  const kv = Math.max(0, parseFloat(document.getElementById("motKV").value || 0));
+  const s = Math.max(1, parseInt(document.getElementById("motS").value || 6, 10));
+  const vNom = s * 3.7;
+  const vFull = s * 4.2;
+  const rpmNom = Math.round(kv * vNom);
+  const rpmFull = Math.round(kv * vFull);
+  document.getElementById("motResults").innerHTML = `
+    <div class="res-box"><div class="res-val">${rpmNom.toLocaleString("uk-UA")}</div><div class="res-lbl">об/хв на номіналі (${vNom.toFixed(1)} В)</div></div>
+    <div class="res-box"><div class="res-val">${rpmFull.toLocaleString("uk-UA")}</div><div class="res-lbl">об/хв на повному заряді (${vFull.toFixed(1)} В)</div></div>
+  `;
+}
+
+function exportProgress() {
+  const str = JSON.stringify(state);
+  document.getElementById("jsonArea").value = str;
+  if (navigator.clipboard) navigator.clipboard.writeText(str).catch(() => {});
+  showToast("Прогрес скопійовано у поле та буфер");
+}
+function importProgress() {
+  try {
+    const parsed = JSON.parse(document.getElementById("jsonArea").value.trim());
+    state = { ...structuredClone(DEFAULT_STATE), ...parsed };
+    saveState();
+    applyTheme();
+    renderSafety();
+    renderProgress();
+    showToast("Прогрес відновлено ✓");
+  } catch {
+    showToast("Помилка: некоректний JSON");
+  }
+}
+
+applyTheme();
+renderRoadmap();
+renderSafety();
+renderProgress();
+renderFlashcard();
+renderQuiz();
+calcBattery();
+calcMotor();
+</script>
+</body>
+</html>
